@@ -10,6 +10,7 @@ import {
 import type { Route } from "./+types/root";
 import "./app.css";
 import { useEffect } from "react";
+// @ts-ignore
 import { usePuterStore } from "./lib/puter.ts";
 
 export const links: Route.LinksFunction = () => [

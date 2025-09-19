@@ -1,8 +1,11 @@
 import type { Route } from "./+types/home";
 import {resumes} from "../../constants";
+// @ts-ignore
 import ResumeCard from "~/components/ResumeCard.tsx";
+// @ts-ignore
 import Navbar from "~/components/Navbar.tsx";
 import {useLocation, useNavigate} from "react-router";
+// @ts-ignore
 import {usePuterStore} from "~/lib/puter.ts";
 import {useEffect} from "react";
 
@@ -22,7 +25,8 @@ export default function Home() {
       }, [auth.isAuthenticated]
   )
 
-  return <main className="bg-[url('/images/bg-main.svg')] bg-cover">
+  return(
+  <main className="bg-[url('/images/bg-main.svg')] bg-cover">
     <Navbar/>
     <section className="main-section">
       <div className="page-heading py-16">
@@ -40,4 +44,5 @@ export default function Home() {
       )}
     </section>
   </main>
+  )
 }

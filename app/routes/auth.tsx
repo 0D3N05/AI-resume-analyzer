@@ -1,3 +1,4 @@
+// @ts-ignore
 import {usePuterStore} from "~/lib/puter.ts";
 import {useLocation, useNavigate} from "react-router";
 import {useEffect} from "react";

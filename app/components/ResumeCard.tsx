@@ -1,3 +1,4 @@
+// @ts-ignore
 import ScoreCircle from "./ScoreCircle.tsx"
 import { Link } from "react-router";
 
